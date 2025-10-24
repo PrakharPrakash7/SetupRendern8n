@@ -11,6 +11,6 @@ services:
       - key: N8N_PORT
         value: 10000
       - key: WEBHOOK_URL
-        value: https://your-render-app-name.onrender.com/
+        value: https://setuprendern8n.onrender.com
       - key: N8N_ENCRYPTION_KEY
         generateValue: true
